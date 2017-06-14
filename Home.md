@@ -7,3 +7,6 @@ You have a player character to travel arround the world and to build objects. Yo
 The monsters have a skill and level system.
 
 + [World](https://github.com/JohnBoyJohn/Game_Engine/wiki/World)
++ [Player](https://github.com/JohnBoyJohn/Game_Engine/wiki/Player)
++ [Monsters](https://github.com/JohnBoyJohn/Game_Engine/wiki/Monsters)
++ [Fights](https://github.com/JohnBoyJohn/Game_Engine/wiki/Fights)

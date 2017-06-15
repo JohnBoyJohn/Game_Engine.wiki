@@ -13,3 +13,4 @@ The player can populate wild biomes after clearing it completely from monsters, 
 + [Monsters](https://github.com/JohnBoyJohn/Game_Engine/wiki/Monsters)
 + [Fights](https://github.com/JohnBoyJohn/Game_Engine/wiki/Fights)
 + [Colloseum](https://github.com/JohnBoyJohn/Game_Engine/wiki/Colloseum)
++ [Monster Shrine](https://github.com/JohnBoyJohn/Game_Engine/wiki/MonsterShrine)

@@ -18,7 +18,4 @@ Tasks for monsters:
 - collect animal food
 - collect ores
 
-### special building in start town: colloseum
-In the colloseum you can train your monsters to cash a random price against random npc's. Maybe for story scripting very interesting...
-
 [back](https://github.com/JohnBoyJohn/Game_Engine/wiki/World)

@@ -1,6 +1,8 @@
 # Game Engine
 this repo should provide soon a 2D Game Engine.
 
+## Link to the [class uml diagram](https://github.com/JohnBoyJohn/Game_Engine/wiki/UML)
+
 This Game is a mix between dragon quest monsters and minecraft.
 You have a player character to travel arround the world and to build objects. Your monsters repair and use your buildings, harvest resources and defend yourself against wild monsters.
 
